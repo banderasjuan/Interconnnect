@@ -1,31 +1,31 @@
 # 📊 Interconnect Customer Churn Prediction System
 
-## Descripción del Proyecto
-Sistema completo de machine learning para predecir la cancelación de clientes (churn) en una empresa de telecomunicaciones, desarrollado para optimizar estrategias de retención y maximizar el valor del ciclo de vida del cliente (CLV).
+## Project Overview
+Comprehensive machine learning system for predicting customer churn in telecommunications, developed to optimize retention strategies and maximize customer lifetime value (CLV).
 
-## Contexto de Negocio
-Interconnect necesitaba identificar proactivamente clientes con alta probabilidad de cancelación para implementar campañas de retención targeted, reduciendo la pérdida de ingresos y mejorando la satisfacción del cliente.
+## Business Context
+Interconnect needed to proactively identify customers with high cancellation probability to implement targeted retention campaigns, reducing revenue loss and improving customer satisfaction.
 
-## Metodología y Enfoque
-- **Integración de datos**: Análisis y merge de 4 datasets (contract, internet, personal, phone)
-- **EDA exhaustivo**: Análisis exploratorio segmentado por tipo de servicio
-- **Feature Engineering**: Creación de variables de antigüedad y servicios combinados
-- **Modelado comparativo**: Implementación de 5 algoritmos ML con validación cruzada
-- **Optimización**: RandomizedSearchCV para tuning de hiperparámetros
+## Methodology & Approach
+- **Data Integration**: Analysis and merge of 4 datasets (contract, internet, personal, phone)
+- **Comprehensive EDA**: Exploratory analysis segmented by service type
+- **Feature Engineering**: Creation of tenure variables and combined service features
+- **Comparative Modeling**: Implementation of 5 ML algorithms with cross-validation
+- **Optimization**: RandomizedSearchCV for hyperparameter tuning
 
-## Tecnologías Utilizadas
+## Technologies Used
 - **Python**: Pandas, NumPy, Scikit-learn, LightGBM
-- **Visualización**: Matplotlib, Seaborn
+- **Visualization**: Matplotlib, Seaborn
 - **ML Models**: Dummy, Logistic Regression, Decision Tree, Random Forest, LightGBM
-- **Evaluación**: ROC-AUC, Confusion Matrix, Classification Report
+- **Evaluation**: ROC-AUC, Confusion Matrix, Classification Report
 
-## Resultados y Valor Empresarial
-- Pipeline end-to-end desde datos brutos hasta modelo productivo
-- Comparación sistemática de algoritmos para selección óptima
-- Reporte ejecutivo con recomendaciones accionables
-- Framework reutilizable para análisis de churn en telecomunicaciones
+## Results & Business Value
+- End-to-end pipeline from raw data to production model
+- Systematic algorithm comparison for optimal selection
+- Executive report with actionable recommendations
+- Reusable framework for telecommunications churn analysis
 
-## Impacto Potencial
-- Reducción estimada del churn en 15-25%
-- ROI proyectado: millones en ingresos retenidos
-- Optimización de campañas de marketing directo
+## Potential Impact
+- Estimated 15-25% churn reduction
+- Projected ROI: millions in retained revenue
+- Optimized direct marketing campaigns
